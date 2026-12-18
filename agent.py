@@ -15,7 +15,7 @@ load_dotenv()
 
 # Initialize Groq LLM
 llm = ChatGroq(
-    model=os.getenv("GROQ_MODEL"),
+    model="openai/gpt-oss-120b",
     temperature=0,
     api_key=os.getenv("GROQ_API_KEY")
 )
